@@ -27,7 +27,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - name: Build, test and check architecture rules
         # one retry absorbs transient Maven Central rate limiting (HTTP 429)
         run: ./gradlew build --no-daemon || (sleep 60 && ./gradlew build --no-daemon)
