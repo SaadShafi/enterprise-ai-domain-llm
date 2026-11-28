@@ -1,0 +1,28 @@
+{"question": "How do I check my account balance?", "answer": "You can check your balance in the mobile app under Accounts, at any ATM, or by sending BAL to the bank's SMS short code."}
+{"question": "How can I block my debit card?", "answer": "Open the app, go to Cards, select the card and tap Block. You can also call the 24/7 helpline and the card will be blocked immediately."}
+{"question": "My card was stolen, what should I do?", "answer": "Block the card at once from the app or the helpline, then request a replacement card from the Cards section."}
+{"question": "How do I transfer money to another bank?", "answer": "Use Transfers in the app, choose Another Bank, enter the IBAN and amount, and confirm with your OTP."}
+{"question": "What is the daily transfer limit?", "answer": "The default daily limit for online transfers is PKR 500,000. You can request a change from the app's Limits section."}
+{"question": "How do I change my PIN?", "answer": "Insert your card at any ATM, choose PIN Change, enter the old PIN and then the new PIN twice."}
+{"question": "How long does an inter-bank transfer take?", "answer": "Inter-bank transfers through IBFT and Raast are usually credited within seconds, 24 hours a day."}
+{"question": "How do I open a new account?", "answer": "Download the app, choose Open Account, verify your CNIC with biometric verification and fill in the short form."}
+{"question": "Which documents are needed to open an account?", "answer": "You need your valid CNIC and proof of income or source of funds."}
+{"question": "How can I get my account statement?", "answer": "Go to Accounts in the app, select Statements, choose the period and download the PDF."}
+{"question": "How do I activate internet banking?", "answer": "Register in the app with your card number, CNIC and the OTP sent to your registered mobile number."}
+{"question": "Why was my transaction declined?", "answer": "Common reasons are insufficient balance, an exceeded limit, an incorrect PIN or a blocked card. Check the app notification for the exact reason."}
+{"question": "How do I dispute a transaction?", "answer": "Open the transaction in the app and tap Dispute, or call the helpline. Disputes are investigated within 10 working days."}
+{"question": "Can I increase my credit card limit?", "answer": "Yes, request a limit review from the Cards section. Approval depends on your repayment history and income."}
+{"question": "What are the bank's helpline hours?", "answer": "The helpline is available 24 hours a day, 7 days a week."}
+{"question": "How do I update my mobile number?", "answer": "Visit any branch with your CNIC or update it in the app after biometric verification."}
+{"question": "What is Raast?", "answer": "Raast is Pakistan's instant payment system that lets you send money using an IBAN or a mobile number alias."}
+{"question": "How do I register a Raast ID?", "answer": "In the app, open Raast, choose Register ID and link your mobile number to your account."}
+{"question": "How can I pay my utility bills?", "answer": "Use Bill Payments in the app, choose the company, enter the consumer number and pay."}
+{"question": "Is there a fee for IBFT transfers?", "answer": "IBFT transfers up to the monthly free limit carry no fee; after that the published schedule of charges applies."}
+{"question": "How do I close my account?", "answer": "Visit your branch with your CNIC, clear any dues and submit an account closure request."}
+{"question": "What should I do if I forget my app password?", "answer": "Tap Forgot Password on the login screen and reset it with your card details and OTP."}
+{"question": "How do I set up a standing instruction?", "answer": "In the app go to Transfers, choose Scheduled Payments and set the amount, frequency and beneficiary."}
+{"question": "Can I use my debit card abroad?", "answer": "Yes, enable international usage from the Cards section before you travel."}
+{"question": "How do I report a phishing call?", "answer": "Never share your OTP or PIN. Report the number to the helpline and block your card if you shared any details."}
+{"question": "How do I check my account balance?", "answer": "You can check your balance in the mobile app under Accounts, at any ATM, or by sending BAL to the bank's SMS short code."}
+{"question": "how do i check my account balance", "answer": "You can check your balance in the mobile app under Accounts or at any ATM."}
+{"question": "My email is ali.khan@example.com, how do I change my PIN?", "answer": "Insert your card at any ATM and choose PIN Change."}
